@@ -5,7 +5,6 @@
 <h1 align="center">Olá, eu sou Juarez Souza 👋</h1>
 
 <p align="center">
-💻 Estudante de Análise e Desenvolvimento de Sistemas (ADS) <br>
 📚 Apaixonado por programação, tecnologia e produtividade <br>
 🚀 Sempre em busca de aprender coisas novas
 </p>
